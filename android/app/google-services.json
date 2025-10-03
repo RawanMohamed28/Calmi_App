@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "20412745752",
+    "project_id": "calmi-a7b9c",
+    "storage_bucket": "calmi-a7b9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20412745752:android:ce5797a8c4db3afe0b1b6d",
+        "android_client_info": {
+          "package_name": "com.example.calmi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmx5jP6HakL5IGTzT5N-t5B8HBTLVpYNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
